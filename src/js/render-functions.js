@@ -21,7 +21,7 @@ export const createGallery = images => {
         comments,
         downloads,
       }) =>
-        `<li class="gallery-item"><a class="gallery-link" data-title="${tags}" href="${largeImageURL}"><img class="gallery-image" src="${webformatURL}" alt="${tags}"/></a><ul class="info-list"><li class="info-item"><b>Likes</b><span>${likes}</span></li><li class="info-item"><b>Views</b><span>${views}</span></li><li class="info-item"><b>Comments</b><span>${comments}</span></li><li class="info-item"><b>Downloads</b><span>${downloads}</span></li></ul></li>`
+        `<li class="gallery-item"><a class="gallery-link" data-description="${tags}" href="${largeImageURL}"><img class="gallery-image" src="${webformatURL}" alt="${tags}"/></a><ul class="info-list"><li class="info-item"><b>Likes</b><span>${likes}</span></li><li class="info-item"><b>Views</b><span>${views}</span></li><li class="info-item"><b>Comments</b><span>${comments}</span></li><li class="info-item"><b>Downloads</b><span>${downloads}</span></li></ul></li>`
     )
     .join('');
   galleryList.insertAdjacentHTML('beforeend', markup);
